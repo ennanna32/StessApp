@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Тренажёр ударений</string>
+    <string name="main_title">Тренажёр ударений</string>
+    <string name="start_training">Начать тренировку</string>
+    <string name="dictionary">Словарь</string>
+    <string name="stats">Статистика</string>
+    <string name="question">Вопрос %1$d из %2$d</string>
+    <string name="next">Дальше</string>
+    <string name="correct">Верно</string>
+    <string name="wrong">Правильно: %1$s</string>
+    <string name="result_title">Результат</string>
+    <string name="result_score">%1$d из %2$d</string>
+    <string name="result_accuracy">Точность: %1$d%%</string>
+    <string name="mistakes_title">Ошибки:</string>
+    <string name="no_mistakes">Ошибок нет</string>
+    <string name="repeat">Повторить</string>
+    <string name="to_main">На главную</string>
+    <string name="dict_title">Словарь</string>
+    <string name="example">Пример: %1$s</string>
+    <string name="stats_title">Статистика</string>
+    <string name="stats_correct">Правильных: %1$d</string>
+    <string name="stats_wrong">Неправильных: %1$d</string>
+    <string name="stats_accuracy">Точность: %1$d%%</string>
+    <string name="stats_learned">Изучено слов: %1$d</string>
+    <string name="info_title">Об авторе</string>
+    <string name="info_author_name">Хетагурова Виктория Виллиевна</string>
+    <string name="info_author_role">Студент-разработчик, группа 404ИС-23</string>
+    <string name="info_project_title">Информация о проекте</string>
+    <string name="info_project_text">Индивидуальный проект на тему «Тренажёр ударений» по дисциплине «МДК.01.03. Разработка мобильных приложений». Проект подготовил студент Хетагурова Виктория Виллиевна группы 404ИС-23. Руководитель проекта Кусков Федор Витальевич.</string>
+    <string name="back">Назад</string>
+    <string name="back_main">На главную</string>
+    <string name="info_desc_btn">Об авторе</string>
+    <string name="stats_desc_btn">Статистика</string>
+</resources>

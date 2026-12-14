@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="primary">#FFB6C1</color>
+    <color name="primary_dark">#FF8DA1</color>
+    <color name="white">#FFFFFF</color>
+    <color name="bg">#FFF0F5</color>
+    <color name="text">#4A3B3B</color>
+
+    <color name="gray">#BDBDBD</color>
+    <color name="letter_bg">#FFE4E1</color>
+
+
+    <color name="green">#81C784</color>
+    <color name="green_light">#E8F5E9</color>
+    <color name="red">#E57373</color>
+    <color name="red_light">#FFEBEE</color>
+</resources>
